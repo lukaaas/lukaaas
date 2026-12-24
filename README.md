@@ -16,8 +16,10 @@ Während meines Studiums habe ich als Mentor gearbeitet, mit Java-Aufgaben aus d
 
 ## Womit ich arbeite
 
-<img src="assets/typescript.svg" height="36" alt="TypeScript">
-<img src="assets/react-native.svg" height="36" alt="React Native">
-<img src="assets/expo.svg" height="36" alt="Expo">
-<img src="assets/sqlite.svg" height="36" alt="SQLite">
-<img src="assets/java.svg" height="36" alt="Java">
+<p>
+  <img src="assets/typescript.svg" height="36" alt="TypeScript">
+  <img src="assets/react-native.svg" height="36" alt="React Native">
+  <img src="assets/expo.svg" height="36" alt="Expo">
+  <img src="assets/sqlite.svg" height="36" alt="SQLite">
+  <img src="assets/java.svg" height="36" alt="Java">
+</p>
