@@ -12,6 +12,8 @@
 
 Während meines Studiums habe ich als Mentor gearbeitet, mit Java-Aufgaben aus dem ersten Semester: von der ersten Schleife bis zu Klassen und Vererbung.
 
+**Zum Ausprobieren:** [Kleine Java-Übungen](https://github.com/lukaaas/java-uebungen) mit Tipps, erklärten Lösungen und automatischer Prüfung.
+
 <img src="assets/java-einstieg.svg" width="100%" alt="Java-Beispiel: Eine Schleife zeichnet eine Treppe aus Sternen. Themen: Schleifen, Felder, Klassen, Vererbung, Pakete.">
 
 ## Womit ich arbeite
